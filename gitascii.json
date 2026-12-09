@@ -11566,23 +11566,6 @@
       "instanceId": "widget_1796866637014_3"
     },
     {
-      "widgetId": "footer",
-      "name": "Footer Widget",
-      "position": {
-        "x": 0,
-        "y": 578
-      },
-      "size": {
-        "width": 800,
-        "height": 50
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796866637014_4"
-    },
-    {
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
@@ -11611,6 +11594,26 @@
       "visible": true,
       "zIndex": 6,
       "instanceId": "widget_1796866637014_5"
+    },
+    {
+      "instanceId": "widget_e544527b-2d5a-4143-9469-3e19e02a0486",
+      "widgetId": "controlplane-command-deck",
+      "name": "Controlplane-command-deck Widget",
+      "position": {
+        "x": 0,
+        "y": 570
+      },
+      "size": {
+        "width": 800,
+        "height": 280
+      },
+      "config": {
+        "layoutType": "hero",
+        "accentColor": "#00A7D1"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -11627,7 +11630,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796829367753_dt12s",
-    "updatedAt": "2026-12-09T15:16:10.676Z"
+    "revision": "rev_1796829553537_gdweb",
+    "updatedAt": "2026-12-09T15:19:16.063Z"
   }
 }

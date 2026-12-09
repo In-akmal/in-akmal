@@ -11611,29 +11611,6 @@
       "visible": true,
       "zIndex": 6,
       "instanceId": "widget_1796866637014_5"
-    },
-    {
-      "instanceId": "widget_91eb9a60-abfb-45c5-b7c1-f16a4540d6ad",
-      "widgetId": "gitfut-card",
-      "name": "Gitfut-card Widget",
-      "position": {
-        "x": 0,
-        "y": 736
-      },
-      "size": {
-        "width": 300,
-        "height": 420
-      },
-      "config": {
-        "transparentBackground": true,
-        "hideBorder": true,
-        "hideDecorations": true,
-        "showTitle": false,
-        "enableHolo": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -11650,7 +11627,7 @@
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796829182704_32paa",
-    "updatedAt": "2026-12-09T15:13:05.259Z"
+    "revision": "rev_1796829237866_6uphy",
+    "updatedAt": "2026-12-09T15:14:00.281Z"
   }
 }

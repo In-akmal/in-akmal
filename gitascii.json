@@ -11619,15 +11619,15 @@
     "accentColor": "#c5ff4a",
     "borderColor": "#252525",
     "fontFamily": "'JetBrains Mono', monospace",
-    "borderRadius": 0,
-    "padding": 24,
+    "borderRadius": 6,
+    "padding": 28,
     "themeMode": "dark",
     "templateStyle": "native"
   },
   "templateId": "cyberpunk",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796829237866_6uphy",
-    "updatedAt": "2026-12-09T15:14:00.281Z"
+    "revision": "rev_1796829367753_dt12s",
+    "updatedAt": "2026-12-09T15:16:10.676Z"
   }
 }
